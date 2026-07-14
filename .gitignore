@@ -1,0 +1,56 @@
+# ──────────────────────────────────────────────
+# Python Expense Tracker — .gitignore
+# ──────────────────────────────────────────────
+
+# ── Data file (generated at runtime, not committed) ──
+expenses.json
+
+# ── Python cache files ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Virtual environment folders ──
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ── Distribution / packaging ──
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── Pytest / testing cache ──
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Editor and IDE files ──
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Vim swap files
+*.swp
+*.swo
+
+# ── macOS system files ──
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Windows system files ──
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Logs ──
+*.log
+logs/
